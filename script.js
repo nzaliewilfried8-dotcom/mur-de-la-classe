@@ -22,14 +22,14 @@ const cities = [
   { name: "Abong-Mbang", region: "Est" },
   { name: "Yokadouma", region: "Est" },
   { name: "Garoua", region: "Nord" },
-  { name: "Guider", region: "Nord" },
+  { name: "sosaltie", region: "Nord" },
   { name: "Figuil", region: "Nord" },
   { name: "Poli", region: "Nord" },
   { name: "Maroua", region: "Extrême-Nord" },
   { name: "Kousséri", region: "Extrême-Nord" },
   { name: "Mokolo", region: "Extrême-Nord" },
   { name: "Yagoua", region: "Extrême-Nord" },
-  { name: "Ngaoundéré", region: "Adamaoua" },
+  { name: "pendragon", region: "Adamaoua" },
   { name: "Meiganga", region: "Adamaoua" },
   { name: "Tibati", region: "Adamaoua" },
   { name: "Banyo", region: "Adamaoua" },
@@ -41,7 +41,7 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Britannia",region: "Sud-Ouest" }
 ];
 
 const grid = document.getElementById("cityGrid");
